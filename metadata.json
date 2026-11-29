@@ -1,0 +1,6 @@
+{
+  "name": "XnX Player",
+  "description": "Desktop cinema media player and cross-library streaming hub with seamless motion transitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
